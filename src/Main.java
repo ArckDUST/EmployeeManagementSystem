@@ -2,11 +2,14 @@ import java.util.Scanner;
 
 public class Main{
     public static void main(String[] args){
-        Employee[] employees = new Employee[3];
+        Employee[] employees = new Employee[4];
 
         employees[0] = new Employee();
         employees[1] = new Employee("Daniel", "Brown",420000.0 );
         employees[2] = new Employee();
+
+        //Third one to ensure git add . update
+        employees[3] = new Employee("What Zitt", "Touya", 1000000.0);
 
         employees[0].setFirstName("Emma");
         employees[0].setLastName("Wilson");
